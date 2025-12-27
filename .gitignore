@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Vector stores / local data
+vectorstore/
+
+# OS / IDE
+.DS_Store
+.idea/.env
+*.env
